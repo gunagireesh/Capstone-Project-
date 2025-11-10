@@ -1,0 +1,267 @@
+[2025-10-15 14:37:14] Connection from 127.0.0.1
+GET /test HTTP/1.1
+User-Agent: Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6899
+Host: 127.0.0.1:8080
+Connection: Keep-Alive
+
+=============================================
+[2025-10-15 14:37:14] Connection from 127.0.0.1
+GET /test HTTP/1.1
+User-Agent: Mozilla/5.0 (Windows NT; Windows NT 10.0; en-IN) WindowsPowerShell/5.1.26100.6899
+Host: 127.0.0.1:8080
+Connection: Keep-Alive
+
+=============================================
+[2025-10-15 14:39:05] Connection from 127.0.0.1
+GET /test HTTP/1.1
+Host: 127.0.0.1:8080
+User-Agent: curl/8.14.1
+Accept: */*
+
+=============================================
+[2025-10-15 14:40:02] Connection from 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.14.1
+Accept: */*
+
+=============================================
+[2025-10-15 14:40:17] Connection from 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.14.1
+Accept: */*
+Content-Type: text/plain
+Content-Length: 28
+
+=============================================
+[2025-10-15 14:45:26] Connection from 127.0.0.1
+GET /test HTTP/1.1
+Host: 127.0.0.1:8080
+User-Agent: curl/8.14.1
+Accept: */*
+
+=============================================
+[2025-10-15 14:45:35] Connection from 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.14.1
+Accept: */*
+
+=============================================
+[2025-10-15 14:46:31] Connection from 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.14.1
+Accept: */*
+Content-Type: text/plain
+Content-Length: 28
+
+=============================================
+[2025-10-15 14:46:43] Connection from 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+Host: localhost:8080
+User-Agent: curl/8.14.1
+Accept: */*
+Content-Type: text/plain
+Content-Length: 28
+
+=============================================
+[2025-10-15 14:46:57] Connection from 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+Host: localhost:8080
+Accept: */*
+User-Agent: TestAgent/1.0
+X-My-Header: secret
+
+=============================================
+[2025-10-15 14:50:38] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-15 14:51:03] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 14:51:25] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 15:05:35] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-15 15:12:35] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 15:12:53] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 15:12:55] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 15:29:09] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 15:29:14] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
+[2025-10-15 16:36:53] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-17 09:06:36] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-17 09:06:38] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-17 09:08:54] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-17 09:09:15] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+x-my-header: secret
+host: localhost:8080
+accept: */*
+user-agent: TestAgent/1.0
+
+
+=============================================
+[2025-10-17 09:09:50] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-17 09:10:10] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-17 09:10:23] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-17 09:10:26] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-17 09:10:27] IP: 0:0:0:0:0:0:0:1
+GET / HTTP/1.1
+host: localhost:8080
+user-agent: curl/8.14.1
+accept: */*
+
+
+=============================================
+[2025-10-17 09:11:02] IP: 0:0:0:0:0:0:0:1
+POST / HTTP/1.1
+content-length: 28
+host: localhost:8080
+content-type: text/plain
+user-agent: curl/8.14.1
+accept: */*
+
+hello honeypot! test payload
+
+=============================================
